@@ -1,0 +1,22 @@
+LIBRARY "TextShaping.dll"
+EXPORTS
+BuildOtlCache = _BuildOtlCache
+FreeOtlResources = _FreeOtlResources
+GetOtlFeatureDefs = _GetOtlFeatureDefs
+GetOtlGlyphAlternates = _GetOtlGlyphAlternates
+GetOtlLangSysList = _GetOtlLangSysList
+GetOtlScriptList = _GetOtlScriptList
+GetOtlVersion = _GetOtlVersion
+RepositionOtlSingleGlyph = _RepositionOtlSingleGlyph
+SubstituteOtlSingleGlyph = _SubstituteOtlSingleGlyph
+ValidateLogClust = _ValidateLogClust
+OtlAssertFailed = _OtlAssertFailed
+ShapingCreateFontCacheData = _ShapingCreateFontCacheData
+ShapingDrawGlyphs = _ShapingDrawGlyphs
+ShapingGetBreakingProperties = _ShapingGetBreakingProperties
+ShapingGetCombiningOptions = _ShapingGetCombiningOptions
+ShapingGetGlyphPositions = _ShapingGetGlyphPositions
+ShapingGetGlyphs = _ShapingGetGlyphs
+ShapingLoadScriptEngine = _ShapingLoadScriptEngine
+ShapingSetAssertFunction = _ShapingSetAssertFunction
+ShapingSetInvariantAssertFunction = _ShapingSetInvariantAssertFunction
